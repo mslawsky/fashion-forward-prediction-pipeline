@@ -34,11 +34,11 @@ The whole workflow runs inside one pipeline: imputation, encoding, feature engin
 
 The target is imbalanced: about **82%** of reviews recommend the product.
 
-![Target class balance](target_distribution.png)
+![Target class balance](target-distribution.png)
 
 Review length feeds one of the engineered features (a word count measured by spaces), so it is compared across the two classes.
 
-![Review length by recommendation](review_length.png)
+![Review length by recommendation](review-length.png)
 
 ---
 
@@ -91,11 +91,11 @@ Always predicting "recommended" would already score about 82% accuracy. So the e
 
 **Key finding:** Accuracy barely moved, but the tuned model catches **76% more** negative reviews (recall went from 0.37 to 0.65). Balanced class weights did most of the work. Results for the recommended class stayed essentially the same.
 
-![Confusion matrix](confusion_matrix.png)
+![Confusion matrix](confusion-matrix.png)
 
 The top 20 features by importance show which words, phrases and engineered signals the tuned model relies on most.
 
-![Top features](feature_importance.png)
+![Top features](feature-importance.png)
 
 ---
 
